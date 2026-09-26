@@ -1,2 +1,2 @@
-# Coherent Human-Scene Reconstruction from Multi-Person Multi-View Video in a Single Pass
+# HARMONI: Aligning Human and Scene Priors for Multi-View 4D Reconstruction
 Code will be released upon acceptance.
